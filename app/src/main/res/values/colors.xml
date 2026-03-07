@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="brand">#935628</color> <!-- Caramel - צבע ראשי -->
+    <color name="secondary">#884A1B</color> <!-- Almond - צבע משני -->
+
+    <color name="bg">#E6DFD8</color> <!-- רקע חמים -->
+    <color name="surface">#FFFFFF</color> <!-- כרטיסים -->
+
+    <color name="cream">#E5D1AD</color> <!-- הדגשות עדינות -->
+
+    <color name="textPrimary">#1F2937</color>
+    <color name="textSecondary">#6B7280</color>
 </resources>
